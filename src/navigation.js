@@ -22,16 +22,7 @@ export const headerData = {
     },
     {
       text: 'Blog',
-      links: [
-        {
-          text: 'Blog List',
-          href: getBlogPermalink(),
-        },
-        {
-          text: '10 monuments à voir à Paris',
-          href: getPermalink('10-monuments-a-voir-a-paris', 'post'),
-        },
-      ],
+      href: getBlogPermalink(),
     },
   ],
 };
