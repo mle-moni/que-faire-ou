@@ -2,7 +2,7 @@
 publishDate: 2024-05-26T00:00:00Z
 title: 10 monuments à voir à Paris
 excerpt: Découvrez les 10 monuments incontournables de Paris, une ville riche en histoire et en culture. De la majestueuse Tour Eiffel à l'impressionnante Cathédrale Notre-Dame, en passant par le célèbre Louvre et l'élégant Arc de Triomphe, explorez les joyaux architecturaux qui font de Paris une destination de rêve pour les voyageurs du monde entier.
-image: /blog-images/monuments-paris-splash.jpg
+image: ~/assets/images/blog/10-monuments-a-voir-a-paris/monuments-paris-splash.jpg
 category: Paris
 tags:
   - top 10
@@ -34,7 +34,7 @@ Cette magnifique cathédrale gothique, célèbre pour son architecture impressio
 
 Le Musée du Louvre, ancien palais royal, est aujourd'hui le plus grand musée d'art du monde. Abritant des œuvres célèbres telles que la Joconde et la Vénus de Milo, le Louvre est un véritable trésor pour les amateurs d'art et d'histoire.
 
-N'oubliez pas planifier à l'avance ce que vous voulez voir dans le musée en amont : le musée est beaucoup trop grand pour pouvoir oser tout voir en 1 visite !
+N'oubliez pas planifier à l'avance ce que vous voulez voir dans le musée en amont : le musée est beaucoup trop grand pour pouvoir espérer tout voir en une seule visite !
 
 Je vous conseille aussi de regarder le calendrier des expositions temporaires et/ou des spectacles et évenements sur le [site du Louvre](https://www.louvre.fr)
 
