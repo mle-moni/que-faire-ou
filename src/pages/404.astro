@@ -10,14 +10,16 @@ const title = `Error 404`;
     <div class="container flex flex-col items-center justify-center px-5 mx-auto my-8">
       <div class="max-w-md text-center">
         <h2 class="mb-8 font-bold text-9xl">
-          <span class="sr-only">Error</span>
+          <span class="sr-only">Erreur</span>
           <span class="text-primary">404</span>
         </h2>
-        <p class="text-3xl font-semibold md:text-3xl">Sorry, we couldn't find this page.</p>
-        <p class="mt-4 mb-8 text-lg text-muted dark:text-slate-400">
-          But dont worry, you can find plenty of other things on our homepage.
+        <p class="text-3xl font-semibold md:text-3xl">
+          Navré, on a fait ce qu'on a pu mais impossible de retrouver cette page.
         </p>
-        <a rel="noopener noreferrer" href={getHomePermalink()} class="btn ml-4">Back to homepage</a>
+        <p class="mt-4 mb-8 text-lg text-muted dark:text-slate-400">
+          Après ne t'en fais pas pour autant, il y a plein d'autres choses sympa a voir sur ce site !
+        </p>
+        <a rel="noopener noreferrer" href={getHomePermalink()} class="btn ml-4">Retour à l'accueil</a>
       </div>
     </div>
   </section>
