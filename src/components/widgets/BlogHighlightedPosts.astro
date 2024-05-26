@@ -3,10 +3,10 @@ import { APP_BLOG } from 'astrowind:config';
 
 import Grid from '~/components/blog/Grid.astro';
 
-import { getBlogPermalink } from '~/utils/permalinks';
-import { findPostsByIds } from '~/utils/blog';
 import WidgetWrapper from '~/components/ui/WidgetWrapper.astro';
 import type { Widget } from '~/types';
+import { findPostsByIds } from '~/utils/blog';
+import { getBlogPermalink } from '~/utils/permalinks';
 
 export interface Props extends Widget {
   title?: string;
@@ -18,7 +18,7 @@ export interface Props extends Widget {
 
 const {
   title = await Astro.slots.render('title'),
-  linkText = 'View all posts',
+  linkText = 'Voir tous les articles',
   linkUrl = getBlogPermalink(),
   information = await Astro.slots.render('information'),
   postIds = [],
@@ -47,7 +47,7 @@ const posts = APP_BLOG.isEnabled ? await findPostsByIds(postIds) : [];
                 class="text-muted dark:text-slate-400 hover:text-primary transition ease-in duration-200 block mb-6 lg:mb-0"
                 href={linkUrl}
               >
-                {linkText} »
+                {linkText}
               </a>
             )}
           </div>

@@ -30,15 +30,13 @@ export const headerData = {
 export const footerData = {
   links: [
     {
-      title: 'Product',
+      title: 'Où aller',
       links: [
-        { text: 'Features', href: '#' },
-        { text: 'Security', href: '#' },
-        { text: 'Team', href: '#' },
-        { text: 'Enterprise', href: '#' },
-        { text: 'Customer stories', href: '#' },
-        { text: 'Pricing', href: '#' },
-        { text: 'Resources', href: '#' },
+        { text: 'Paris', href: '#' },
+        { text: 'Londres', href: '#' },
+        { text: 'Lyon', href: '#' },
+        { text: 'Marseille', href: '#' },
+        { text: 'Montpellier', href: '#' },
       ],
     },
     {
@@ -47,16 +45,6 @@ export const footerData = {
         { text: '1 semaine', href: '#' },
         { text: '1 jour', href: '#' },
         { text: '3 heures', href: '#' },
-      ],
-    },
-    {
-      title: 'Où aller',
-      links: [
-        { text: 'Paris', href: '#' },
-        { text: 'Londres', href: '#' },
-        { text: 'Lyon', href: '#' },
-        { text: 'Marseille', href: '#' },
-        { text: 'Montpellier', href: '#' },
       ],
     },
   ],

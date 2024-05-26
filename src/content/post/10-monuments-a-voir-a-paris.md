@@ -18,7 +18,13 @@ Paris, capitale de la France, est une ville riche en histoire, en culture et en 
 
 ### 1. La Tour Eiffel
 
-La Tour Eiffel, symbole de Paris et de la France, est un incontournable. Construite en 1889 pour l'Exposition Universelle, cette structure de fer emblématique offre une vue imprenable sur la ville depuis ses différents étages. Ne manquez pas de la visiter de jour comme de nuit, lorsque ses lumières scintillent toutes les heures.
+Construite par Gustave Eiffel pour l'Exposition universelle de 1889, elle était à l'origine destinée à être démontée après 20 ans. Elle est vite devenue importante au coeur des français et sa destruction fut abandonnée.
+
+Monter dans la Tour Eiffel offre une vue imprenable sur la ville depuis ses différents étages, cependant il faut avoir en tête que ce monument attire chaque année des millions de visiteurs, ce qui peut rendre les lieux un peu bondés et parfois difficilement accessibles. Pour moi cela gache un peu l'experience !
+
+Prenez en compte également le prix de l'ascention (30 Euros pour monter au sommet en assenceur au moment de l'écriture de cet article), vous pouvez voir differents tarifs [ici](https://www.toureiffel.paris/fr/tarifs-horaires) (le prix est différents en fonction de l'étage et de si vous voulez montez les escaliers ou non !)
+
+En tout cas, la Tour reste très belle et donne un charme certain à Paris. Je vous conseille de la prendre en photo depuis les nombreux ponts sur la seine (le pont de l'Alma par exemple), quand le soleil se couche ou bien lorsque dans la nuit ses lumières sintillent cela donne de très beaux clichés. Notez que la Tour brille pendant 5 minutes au début de chaque heure à partir de la nuit tombée.
 
 ### 2. La Cathédrale Notre-Dame
 
@@ -27,6 +33,10 @@ Cette magnifique cathédrale gothique, célèbre pour son architecture impressio
 ### 3. Le Louvre
 
 Le Musée du Louvre, ancien palais royal, est aujourd'hui le plus grand musée d'art du monde. Abritant des œuvres célèbres telles que la Joconde et la Vénus de Milo, le Louvre est un véritable trésor pour les amateurs d'art et d'histoire.
+
+N'oubliez pas planifier à l'avance ce que vous voulez voir dans le musée en amont : le musée est beaucoup trop grand pour pouvoir oser tout voir en 1 visite !
+
+Je vous conseille aussi de regarder le calendrier des expositions temporaires et/ou des spectacles et évenements sur le [site du Louvre](https://www.louvre.fr)
 
 ### 4. L'Arc de Triomphe
 
