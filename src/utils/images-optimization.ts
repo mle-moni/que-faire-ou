@@ -1,5 +1,5 @@
 import { getImage } from 'astro:assets';
-import { transformUrl, parseUrl } from 'unpic';
+import { parseUrl, transformUrl } from 'unpic';
 
 import type { ImageMetadata } from 'astro';
 import type { HTMLAttributes } from 'astro/types';
@@ -302,16 +302,21 @@ export async function getImagesOptimized(
   let breakpoints = getBreakpoints({ width: width, breakpoints: widths, layout: layout });
   breakpoints = [...new Set(breakpoints)].sort((a, b) => a - b);
 
-  const srcset = (await transform(image, breakpoints, Number(width) || undefined, Number(height) || undefined))
-    .map(({ src, width }) => `${src} ${width}w`)
-    .join(', ');
+  const getSrcSet = async () => {
+    if (typeof image === 'string' && image.includes('/blog-images')) return null;
+    const srcset = (await transform(image, breakpoints, Number(width) || undefined, Number(height) || undefined))
+      .map(({ src, width }) => `${src} ${width}w`)
+      .join(', ');
+
+    return srcset;
+  };
 
   return {
     src: typeof image === 'string' ? image : image.src,
     attributes: {
       width: width,
       height: height,
-      srcset: srcset || undefined,
+      srcset: (await getSrcSet()) ?? undefined,
       sizes: sizes,
       style: `${getStyle({
         width: width,
