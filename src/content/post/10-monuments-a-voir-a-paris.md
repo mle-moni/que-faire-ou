@@ -10,8 +10,6 @@ metadata:
   canonical: https://que-faire-ou/10-monuments-a-voir-a-paris
 ---
 
-10 Monuments à Voir à Paris
-
 ## Découvrez les incontournables de la Ville Lumière
 
 Paris, capitale de la France, est une ville riche en histoire, en culture et en monuments emblématiques. Pour vous aider à découvrir les joyaux architecturaux de cette magnifique ville, voici une liste des 10 monuments incontournables à voir à Paris.
@@ -66,7 +64,7 @@ Le Palais Garnier, ou Opéra Garnier, est un chef-d'œuvre de l'architecture bar
 
 Ce centre d'art moderne et contemporain se distingue par son architecture avant-gardiste et ses expositions innovantes. Le Centre Pompidou est un lieu incontournable pour les amateurs d'art moderne.
 
-### Conclusion
+## Conclusion
 
 Paris est une ville qui regorge de trésors architecturaux et historiques. Ces 10 monuments emblématiques vous offriront un aperçu fascinant de la richesse culturelle et historique de la capitale française. Préparez-vous à être émerveillé par la beauté et la grandeur de Paris.
 
