@@ -6,8 +6,9 @@ image: ~/assets/images/blog/10-monuments-a-voir-a-paris/monuments-paris-splash.j
 category: Paris
 tags:
   - top 10
+  - monuments
 metadata:
-  canonical: https://que-faire-ou/10-monuments-a-voir-a-paris
+  canonical: https://que-faire-ou.fr/10-monuments-a-voir-a-paris
 ---
 
 ## Découvrez les incontournables de la Ville Lumière

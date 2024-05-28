@@ -1,4 +1,7 @@
+import { findCategories, findTags } from '~/utils/blog';
 import { getAsset, getBlogPermalink, getPermalink } from './utils/permalinks';
+
+const allTags = await findTags();
 
 export const headerData = {
   links: [
@@ -13,12 +16,7 @@ export const headerData = {
     },
     {
       text: 'Tags',
-      links: [
-        {
-          text: 'Mes top 10',
-          href: getPermalink('top-10', 'tag'),
-        },
-      ],
+      links: allTags.map(({ slug, title }) => ({ text: title, href: getPermalink(slug, 'tag') })),
     },
     {
       text: 'Blog',
@@ -27,24 +25,21 @@ export const headerData = {
   ],
 };
 
+const allCategories = await findCategories();
+
 export const footerData = {
   links: [
     {
       title: 'Où aller',
-      links: [
-        { text: 'Paris', href: '#' },
-        { text: 'Londres', href: '#' },
-        { text: 'Lyon', href: '#' },
-        { text: 'Marseille', href: '#' },
-        { text: 'Montpellier', href: '#' },
-      ],
+      links: allCategories.map(({ slug, title }) => ({ text: title, href: getPermalink(slug, 'category') })),
     },
     {
       title: 'Combien de temps',
       links: [
-        { text: '1 semaine', href: '#' },
-        { text: '1 jour', href: '#' },
-        { text: '3 heures', href: '#' },
+        { text: '1 semaine', href: getBlogPermalink() },
+        { text: '1 jour', href: getBlogPermalink() },
+        { text: '1 week-end', href: getBlogPermalink() },
+        { text: '3 heures', href: getBlogPermalink() },
       ],
     },
   ],

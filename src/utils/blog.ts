@@ -279,19 +279,30 @@ export async function getRelatedPosts(originalPost: Post, maxResults: number = 4
 
 export const findTags = async (): Promise<Array<Taxonomy>> => {
   const posts = await fetchPosts();
+  const tagsSet = new Set();
   const tags = posts.reduce((acc, post: Post) => {
     if (post.tags && Array.isArray(post.tags)) {
-      return [...acc, ...post.tags];
+      const tagsToAdd = post.tags.filter((tag) => {
+        if (tagsSet.has(tag.slug) === false) {
+          tagsSet.add(tag.slug);
+          return true;
+        }
+        return false;
+      });
+
+      return [...acc, ...tagsToAdd];
     }
     return acc;
   }, []);
-  return [...new Set(tags)];
+  return tags;
 };
 
 export const findCategories = async (): Promise<Array<Taxonomy>> => {
   const posts = await fetchPosts();
+  const categorySet = new Set();
   const categories = posts.reduce((acc, post: Post) => {
-    if (post.category) {
+    if (post.category && categorySet.has(post.category.slug) === false) {
+      categorySet.add(post.category.slug);
       return [...acc, post.category];
     }
     return acc;

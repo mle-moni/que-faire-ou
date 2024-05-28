@@ -6,8 +6,9 @@ image: ~/assets/images/blog/les-10-meilleurs-musees-de-paris/paris-musees.webp
 category: Paris
 tags:
   - top 10
+  - musées
 metadata:
-  canonical: https://que-faire-ou/les-10-meilleurs-musees-de-paris
+  canonical: https://que-faire-ou.fr/les-10-meilleurs-musees-de-paris
 ---
 
 ## Mes musées favoris à Paris
@@ -24,6 +25,8 @@ Situé dans une ancienne gare, le Musée d'Orsay est célèbre pour sa collectio
 
 Des chefs-d'œuvre de Monet, Van Gogh, Renoir et bien d'autres y sont exposés. La structure elle-même est une œuvre d'art, avec son horloge emblématique et son architecture unique.
 
+Pour plannifier votre visite, je vous conseille de regarder le planning des expositions temporaires, qui sont souvent d'excellente qualité, sur [le site du musée](https://www.musee-orsay.fr/fr)
+
 ### 2. Musée de l'Orangerie
 
 Ce musée est surtout connu pour les Nymphéas de Monet, une série de peintures monumentales exposées dans deux incroyables salles ovales spécialement conçues.
@@ -35,6 +38,10 @@ Sa localisation au coeur du jardin des Tuileries lui donne vraiment un petit que
 ### 3. Musée du Quai Branly – Jacques Chirac
 
 Ce musée est dédié aux arts et civilisations d'Afrique, d'Asie, d'Océanie et des Amériques. Sa collection impressionnante et ses expositions immersives offrent un voyage fascinant à travers les cultures du monde entier.
+
+C'est un de mes musées préférés à Paris, d'une part parce qu'il est rafraichissant d'apprendre d'avantages sur les cultures du mondes (la plupart des musées parisiens sont centrés sur la culture française et européenne). D'autre part son architecture originale et moderne (par Jean Nouvel) permet une organisation du musée intéressante : la visite de la collection permanente se fait un peu "à la carte" dans une sorte de cercle duquel on entre par le centre, ce qui permet de commencer par ce que l'on veut sans se fermer d'aller voir le reste ensuite. Les œuvres sont réparties en grandes « zones » continentales : l’Asie, l’Océanie, les Amériques et l’Afrique avec un jeu sur la verticalité et de nombreux recoins à découvrir.
+
+Le musée possède également un grand jardin (17 500 m²) dans lequel il est agréable de se poser après la visite.
 
 ### 4. Musée Rodin
 
@@ -66,6 +73,6 @@ Installé dans le magnifique Hôtel Salé, le Musée Picasso possède la plus gr
 
 ## Conclusion
 
-Paris est une ville qui respire l'art et la culture à chaque coin de rue. Cette sélection de musées offre un aperçu des trésors artistiques et historiques que la ville a à offrir. Quel que soit votre intérêt, vous trouverez certainement comme moi, au moins un musée qui éveillera votre curiosité et enrichira votre voyage.
+Paris est une ville qui respire l'art et la culture à chaque coin de rue. Cette sélection de musées offre un aperçu des trésors artistiques et historiques que la ville a à offrir. Quel que soit votre intérêt, vous trouverez certainement comme moi, au moins un musée qui éveillera votre curiosité, enrichira votre voyage et vous permettra de briller en société à votre retour 😉
 
 Bonnes visites et profitez de chaque instant dans cette ville extraordinaire !
