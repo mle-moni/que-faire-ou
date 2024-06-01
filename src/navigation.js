@@ -1,5 +1,5 @@
 import { findCategories, findTags } from '~/utils/blog';
-import { getAsset, getBlogPermalink, getPermalink } from './utils/permalinks';
+import { getBlogPermalink, getPermalink } from './utils/permalinks';
 
 const allTags = await findTags();
 
@@ -48,7 +48,7 @@ export const footerData = {
     // { text: 'Privacy Policy', href: getPermalink('/privacy') },
   ],
   socialLinks: [
-    { ariaLabel: 'RSS', icon: 'tabler:rss', href: getAsset('/rss.xml') },
+    // { ariaLabel: 'RSS', icon: 'tabler:rss', href: getAsset('/rss.xml') },
     { ariaLabel: 'Github', icon: 'tabler:brand-github', href: 'https://github.com/mle-moni' },
   ],
   footNote: `
