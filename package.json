@@ -14,6 +14,7 @@
     "build": "astro build",
     "preview": "astro preview",
     "astro": "astro",
+    "deploy": "sudo rm -rf /var/www/que-faire-ou && sudo mv dist /var/www/que-faire-ou",
     "format": "prettier -w .",
     "lint:eslint": "eslint ."
   },

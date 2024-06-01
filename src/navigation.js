@@ -52,6 +52,6 @@ export const footerData = {
     { ariaLabel: 'Github', icon: 'tabler:brand-github', href: 'https://github.com/mle-moni' },
   ],
   footNote: `
-    Fait avec ❤️ par <a class="text-blue-600 underline dark:text-muted" href="https://mle-moni.fr//"> Mayeul</a> · Tous droits réservés.
+    Fait avec ❤️ par <a class="text-blue-600 underline dark:text-muted" href="https://mle-moni.fr"> Mayeul</a> · Tous droits réservés.
   `,
 };
